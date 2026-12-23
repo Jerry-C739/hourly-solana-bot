@@ -9,9 +9,8 @@ momentum, holds up to 4 symbols with 18-bar momentum above +1% at about
 top 4 if fewer than 8 trades have filled by bar 54, to meet the
 minimum-trades guardrail.
 
-Note: the rank and reward badges from the make.fun README template need the
-GitHub owner/repo filled in once the public repository exists; they are
-intentionally not faked here.
+[![make.fun rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/Jerry-C739/hourly-solana-bot/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e)
+[![make.fun reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/Jerry-C739/hourly-solana-bot/reward.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e)
 
 ## Run it
 
